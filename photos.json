@@ -1,0 +1,20 @@
+[
+  {
+    "img": "hero.webp",
+    "source_file": "photos/8/0.jpg",
+    "width": 1400,
+    "quality": 72,
+    "alt": "Thick green lawn and a rock landscape bed with shrubs beside a gray house",
+    "by_owner": true,
+    "author": "L&L Lawn Care"
+  },
+  {
+    "img": "work-1.webp",
+    "source_file": "photos/8/1.jpg",
+    "width": 900,
+    "quality": 72,
+    "alt": "Freshly mowed, striped front lawn in front of a two-story gray house with navy shutters",
+    "by_owner": false,
+    "author": "Allen Gibson"
+  }
+]
